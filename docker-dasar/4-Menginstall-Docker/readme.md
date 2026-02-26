@@ -7,3 +7,6 @@
 - Notes: 
     - Kenapa di Mac dan Windows perlu Docker Desktop, karena dia bukan Linux jadi perlu memanage docker nya
     - Di Docker Desktop, ada settingan untuk ngatur linux os nya
+
+### Mengecek Docker
+- Untuk mengecek apakah Docker Daemon sudah berjalan, kita bisa gunakan perintah : docker version
